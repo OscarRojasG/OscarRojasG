@@ -19,7 +19,7 @@ Soy Ingeniero Civil Informático y actualmente me desempeño como Profesor Adjun
 * **[Bio Lab Escape: An Educational Game for Teaching Cellular Biology](https://ieeexplore.ieee.org/document/11476589)**
   * Desarrollo y validación empírica de un videojuego educativo diseñado con mecánicas de gamificación para mejorar la retención de conocimientos complejos.
 
-* **[EvaluAI: Automatic Scoring Short-Answer Constructed-Response Questions with LLMs](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5214449)**
+* **[EvaluAI: Automatic Scoring Short-Answer Constructed-Response Questions with LLMs](https://doi.org/10.1016/j.array.2026.101398)**
   * Herramienta de calificación automática impulsada por LLMs (GPT-4o mini) y optimización matemática que evalúa respuestas de estudiantes con precisión de nivel experto.
 
 ### 📫 Contacto y Enlaces
