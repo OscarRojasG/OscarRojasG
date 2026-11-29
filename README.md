@@ -2,7 +2,7 @@
 
 **Ingeniero Civil Informático | Profesor e Investigador Académico | Machine Learning & Optimización**
 
-Soy Ingeniero Civil Informático y actualmente me desempeño como Profesor Adjunto e Investigador en la Escuela de Ingeniería Informática de la Pontificia Universidad Católica de Valparaíso (PUCV). Mi trabajo y mis investigaciones se centran en el desarrollo y aplicación de modelos de optimización y machine learning.
+Soy Ingeniero Civil Informático y actualmente me desempeño como Profesor Agregado e Investigador en la Escuela de Ingeniería Informática de la Pontificia Universidad Católica de Valparaíso (PUCV). Mi trabajo y mis investigaciones se centran en el desarrollo y aplicación de modelos de optimización y machine learning.
 
 ### 💻 Stack Tecnológico
 
